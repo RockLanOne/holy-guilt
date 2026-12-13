@@ -268,7 +268,7 @@ window.STORE = {
       "details": [
         "White front and back script",
         "Pullover with pouch pocket",
-        "Ribbed cuff and hem concept"
+        "Ribbed cuff and hem"
       ],
       "shopifyVariantIds": {},
       "paymentLinks": {}
@@ -419,11 +419,11 @@ window.STORE = {
           "ratio": 1.5
         }
       ],
-      "description": "The icon at a smaller scale. A crimson and white embroidery concept on the front, with the signature above the back opening.",
+      "description": "The icon at a smaller scale. A crimson and white embroidery on the front, with the signature above the back opening.",
       "details": [
-        "Small front embroidery concept",
-        "White rear script concept",
-        "Curved brim and adjustable strap concept"
+        "Small front embroidery",
+        "White rear script",
+        "Curved brim and adjustable strap"
       ],
       "shopifyVariantIds": {},
       "paymentLinks": {}
@@ -474,9 +474,9 @@ window.STORE = {
       ],
       "description": "A satin-look bomber built around the signature. Small chest embroidery, a larger back statement, and a clean black silhouette.",
       "details": [
-        "White embroidery concept, front and back",
+        "White embroidery, front and back",
         "Zip front with welt pockets",
-        "Ribbed collar, cuffs, and hem concept"
+        "Ribbed collar, cuffs, and hem"
       ],
       "shopifyVariantIds": {},
       "paymentLinks": {}

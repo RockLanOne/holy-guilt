@@ -1,5 +1,5 @@
 /* Holy Guilt collection expansion. Load after catalog.js and before store.js.
-   Adds 22 concepts without replacing existing IDs or store configuration. */
+   Adds 22 products without replacing existing IDs or store configuration. */
 (function(){
   'use strict';
   if (!window.STORE || !Array.isArray(window.STORE.products)) {
@@ -744,9 +744,9 @@
     ],
     "description": "The Holy Guilt signature in a compact black script on white headwear. A restrained finishing piece for the collection.",
     "details": [
-      "Black script front embroidery concept",
+      "Black script front embroidery",
       "Curved bill and adjustable rear closure",
-      "Headwear design concept"
+      "Headwear"
     ],
     "shopifyVariantIds": {},
     "paymentLinks": {}
@@ -784,10 +784,10 @@
     ],
     "description": "A bold expression of Holy Guilt. The block identity pairs strong lettering with the crimson halo face.",
     "details": [
-      "Block identity front embroidery concept",
+      "Block identity front embroidery",
       "Structured crown and flat bill",
       "Adjustable snap closure",
-      "Headwear design concept"
+      "Headwear"
     ],
     "shopifyVariantIds": {},
     "paymentLinks": {}
@@ -825,9 +825,9 @@
     ],
     "description": "Holy above, Guilt below. The yellow halo and red horns bring the brand's beautiful contradiction into focus.",
     "details": [
-      "Stacked identity woven patch concept",
+      "Stacked identity woven patch",
       "Folded cuff and rib knit silhouette",
-      "Headwear design concept"
+      "Headwear"
     ],
     "shopifyVariantIds": {},
     "paymentLinks": {}
@@ -962,7 +962,7 @@
     "details": [
       "Crimson face and matching tilted halo",
       "Black eye and frown details",
-      "Black body and ivory sleeve concept",
+      "Black body and ivory sleeve",
       "Striped rib trim and snap-front silhouette",
       "Layering silhouette"
     ],
